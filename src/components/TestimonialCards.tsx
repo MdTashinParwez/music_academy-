@@ -102,7 +102,7 @@ const musicSchoolTestimonials = [
 
 function MusicSchoolTestimonials() {
   return (
-    <div className="h-[40rem] w-full dark:bg-black relative flex flex-col items-center justify-center overflow-hidden py-20">
+    <div id="testimonials" className="h-[40rem] w-full dark:bg-black relative flex flex-col items-center justify-center overflow-hidden py-20">
 
       {/* Subtle grid background */}
       <div

@@ -84,8 +84,8 @@ function Navbar({ className }: { className?: string }) {
         <MenuItem setActive={setActive} active={active} item="About">
           <div className="flex flex-col space-y-3 text-sm bg-white/5 p-4 rounded-lg backdrop-blur-sm">
             <HoveredLink href="/about">Our Story</HoveredLink>
-            <HoveredLink href="/instructors">Instructors</HoveredLink>
-            <HoveredLink href="/testimonials">Testimonials</HoveredLink>
+            <HoveredLink href="/#instructors">Instructors</HoveredLink>
+            <HoveredLink href="/#testimonials">Testimonials</HoveredLink>
           </div>
         </MenuItem>
 

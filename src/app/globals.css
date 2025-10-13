@@ -162,3 +162,9 @@
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
+#instructors {
+  scroll-margin-top: 100px; /* adjust to navbar height */
+}
+#testimonials {
+  scroll-margin-top: 100px; /* adjust to navbar height */
+}
