@@ -117,7 +117,7 @@ const webinars = [
   {
     title: "Live Songwriting Workshop",
     description: "Join our expert composers in a live interactive session where you'll craft your own song from concept to chorus.",
-    image: "https://images.unsplash.com/photo-1522780206295-7d2fcf89a3b2?auto=format&fit=crop&w=1200&q=80"
+    image: "https://images.unsplash.com/photo-1741745977996-d9d9047f98db?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
   },
   {
     title: "Stage Confidence & Performance",
@@ -127,7 +127,7 @@ const webinars = [
   {
     title: "Music Production Masterclass",
     description: "From DAWs to mixing magic — learn to produce professional-level tracks from scratch with real-time demonstrations.",
-    image: "https://images.unsplash.com/photo-1533142266415-ac591a4b1732?auto=format&fit=crop&w=1200&q=80"
+    image: "https://images.unsplash.com/photo-1704250952662-409434c37144?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
   },
   {
     title: "The Future of Digital Music",
