@@ -14,7 +14,11 @@ A Modern Full-Stack Music Learning Platform with interactive courses, upcoming w
 ## 🌐 Live Demo
 
 🔗 **Live Website:** [https://music-academy-blush.vercel.app/](https://music-academy-blush.vercel.app/)
-![alt text](image.png)
+
+
+
+<img width="1883" height="863" alt="image" src="https://github.com/user-attachments/assets/9898b0a4-2bfb-4f20-8e69-6baa01420b9e" />
+
 
 
 ---
@@ -318,7 +322,6 @@ This project is open source and available under the MIT License.
 ## 📞 Support & Contact
 
 - **Website:** [https://music-academy-blush.vercel.app/](https://music-academy-blush.vercel.app/)
-- **Contact Page:** Available in the application
 - **Issues:** Report via GitHub issues
 
 ---
